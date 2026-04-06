@@ -1,4 +1,5 @@
 # 簡化版即時交通事件分析模組
+![DEMO (1)](https://github.com/user-attachments/assets/c5fd9bd7-74ae-4455-afbe-9b3b16534f79)
 
 這是一個基於 YOLO11 的即時交通分析系統，實作了「禁行區域進入」的偵測功能。
 
