@@ -7,7 +7,7 @@ from utils import draw_visuals, log_event
 
 
 def main():
-    # 初始時清空舊的 Log (視需求決定，或者保留)
+    # 初始時清空舊的 Log
     if os.path.exists("events_log.json"): os.remove("events_log.json")
     if os.path.exists("events_log.txt"): os.remove("events_log.txt")
 
@@ -19,7 +19,7 @@ def main():
         return
     detector = TrafficDetector('./weights/yolo11n.pt', device=0)
 
-    # 範例 ROI 座標 (多邊形)
+    # ROI 座標 (多邊形)
     roi_points = [
         [545, 116],  # 左上點
         [522, 167],  # 右上點

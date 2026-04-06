@@ -12,7 +12,6 @@ weights/yolo11x.pt
 DEMO/*.mp4
 
 # --- 日誌檔案 ---
-# 如果你「想」讓面試官看到 log 資料夾裡的紀錄，請把下面這兩行「刪除」或「註解掉」
 # log/*.txt
 # log/*.json
 

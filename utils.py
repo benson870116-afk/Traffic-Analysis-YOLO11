@@ -17,10 +17,10 @@ def draw_visuals(frame, detections, roi, events):
     # 畫偵測框
     for det in detections:
         x1, y1, x2, y2 = map(int, det['bbox'])
-        # 【新增】讀取信心值
+        # 讀取信心值
         conf = det.get('confidence', 0.0)
         
-        # 【修改】根據信心值決定顏色 (高信心綠色，低信心黃色)
+        # 根據信心值決定顏色 (高信心綠色，低信心黃色)
         if conf > 0.7:
             color = (0, 255, 0)  # 綠色
         elif conf > 0.5:
@@ -28,7 +28,7 @@ def draw_visuals(frame, detections, roi, events):
         else:
             color = (0, 165, 255)  # 橘色
         
-        # 【修改】將文字標籤改為包含信心值 (顯示到小數後兩位)
+        # 將文字標籤改為包含信心值 (顯示到小數後兩位)
         label = f"ID:{det['track_id']} {det['class_name']} {det['confidence']:.2f}"
         
         cv2.rectangle(frame, (x1, y1), (x2, y2), color, thickness=2)  # 稍微加粗框線
@@ -38,7 +38,7 @@ def draw_visuals(frame, detections, roi, events):
     # 畫警示文字
     for i, event in enumerate(events):
         conf_alert = event.get('confidence', 0.0)
-        # 【修改】警示文字也加上信心值
+        # 警示文字也加上信心值
         text = f"ALERT: {event['class']} {event['track_id']} ({conf_alert:.2f}) in ROI!"
         cv2.putText(frame, text, (50, 50 + (i * 30)),
                     cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), thickness=2)
@@ -47,7 +47,7 @@ def log_event(event):
     """
     處理事件記錄：輸出至 Console 並寫入 TXT 與 JSON 檔案
     """
-    # 補上時間戳記 [cite: 41]
+    # 補上時間戳記
     curr_time = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     event['time'] = curr_time
     
