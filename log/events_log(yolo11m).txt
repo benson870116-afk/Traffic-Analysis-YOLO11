@@ -1,0 +1,7 @@
+[2026-04-06 20:19:07] restricted_area_entry | ID: 22 | Class: car | Conf: 0.69
+[2026-04-06 20:19:09] restricted_area_entry | ID: 37 | Class: truck | Conf: 0.35
+[2026-04-06 20:19:10] restricted_area_entry | ID: 50 | Class: person | Conf: 0.53
+[2026-04-06 20:19:10] restricted_area_entry | ID: 51 | Class: person | Conf: 0.39
+[2026-04-06 20:19:11] restricted_area_entry | ID: 50 | Class: person | Conf: 0.48
+[2026-04-06 20:19:11] restricted_area_entry | ID: 48 | Class: truck | Conf: 0.39
+[2026-04-06 20:19:12] restricted_area_entry | ID: 78 | Class: person | Conf: 0.52

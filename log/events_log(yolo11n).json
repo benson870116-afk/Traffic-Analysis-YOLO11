@@ -1,0 +1,16 @@
+[
+    {
+        "event": "restricted_area_entry",
+        "track_id": 37,
+        "class": "truck",
+        "confidence": 0.38892146944999695,
+        "time": "2026-04-06 20:14:11"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 37,
+        "class": "truck",
+        "confidence": 0.5023529529571533,
+        "time": "2026-04-06 20:14:11"
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "event": "restricted_area_entry",
+        "track_id": 44,
+        "class": "truck",
+        "confidence": 0.4313797056674957,
+        "time": "2026-04-06 20:22:40"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 44,
+        "class": "truck",
+        "confidence": 0.30218935012817383,
+        "time": "2026-04-06 20:22:41"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 44,
+        "class": "truck",
+        "confidence": 0.37883201241493225,
+        "time": "2026-04-06 20:22:42"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 44,
+        "class": "truck",
+        "confidence": 0.4931499660015106,
+        "time": "2026-04-06 20:22:42"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 61,
+        "class": "person",
+        "confidence": 0.5941728353500366,
+        "time": "2026-04-06 20:22:42"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 59,
+        "class": "person",
+        "confidence": 0.4720212519168854,
+        "time": "2026-04-06 20:22:43"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 44,
+        "class": "truck",
+        "confidence": 0.6888021230697632,
+        "time": "2026-04-06 20:22:43"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 76,
+        "class": "person",
+        "confidence": 0.4046654999256134,
+        "time": "2026-04-06 20:22:44"
+    },
+    {
+        "event": "restricted_area_entry",
+        "track_id": 78,
+        "class": "person",
+        "confidence": 0.43496301770210266,
+        "time": "2026-04-06 20:22:44"
+    }
+]

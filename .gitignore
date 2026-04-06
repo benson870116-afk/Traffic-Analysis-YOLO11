@@ -1,0 +1,22 @@
+# --- Python 暫存檔案 ---
+__pycache__/
+*.pyc
+
+# --- 模型權重檔 (Weights) ---
+# 忽略較大的權重檔，避免上傳失敗
+weights/yolo11m.pt
+weights/yolo11x.pt
+
+# --- 影片與 Demo ---
+# 影片檔案通常很大，建議忽略
+DEMO/*.mp4
+
+# --- 日誌檔案 ---
+# 如果你「想」讓面試官看到 log 資料夾裡的紀錄，請把下面這兩行「刪除」或「註解掉」
+# log/*.txt
+# log/*.json
+
+# --- 系統與開發工具 ---
+.vscode/
+.DS_Store
+Thumbs.db

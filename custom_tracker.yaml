@@ -1,0 +1,13 @@
+# custom_tracker.yaml
+tracker_type: botsort
+track_high_thresh: 0.3   # 保守的高門檻
+track_low_thresh: 0.1    # 保守的低門檻
+new_track_thresh: 0.25    # 需要較高信心才開始新ID（減少碎片）
+track_buffer: 300        # 增加記憶長度到10秒，更容易恢復丟失的ID
+match_thresh: 0.8        # 提高匹配門檻，更嚴格的ID關聯
+gmc_method: sparseOptFlow
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+with_reid: False
+fuse_score: True
+frame_rate: 30

@@ -1,0 +1,2 @@
+[2026-04-06 20:14:11] restricted_area_entry | ID: 37 | Class: truck | Conf: 0.39
+[2026-04-06 20:14:11] restricted_area_entry | ID: 37 | Class: truck | Conf: 0.50
